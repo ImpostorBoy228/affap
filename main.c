@@ -611,6 +611,7 @@ int main(int argc, char *argv[]) {
     int ch;
     while ((ch = getch()) != ERR) {
         if (ch == 3) { // C-c
+            save(&state);
             goto quit_ok;
         } else if (ch == KEY_RESIZE) {
             delwin(text);
